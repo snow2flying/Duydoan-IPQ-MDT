@@ -7,8 +7,8 @@ echo "=========================================================="
 echo ">> [1/4] Embedding DoanDuy Modem Suite & atinout..."
 echo "=========================================================="
 # 1. Embed DoanDuy Modem, Auto-Mesh & SmartHome Suite directly into package/
-DEFAULT_MODEM_SHA="386148d6526fe6fc05fa88c5cf0b0fe4c41d4b2c"
-DEFAULT_MODEM_VERSION="2.9.0-r254"
+DEFAULT_MODEM_SHA="cc7190dec55162babbcfb004c458bebe1929f257"
+DEFAULT_MODEM_VERSION="2.9.0-r265"
 modem_sha="${DOANDUY_MODEM_REVISION:-$DEFAULT_MODEM_SHA}"
 if [[ ! "$modem_sha" =~ ^[0-9a-f]{40}$ ]]; then
     echo "::error::DoanDuy modem revision must be a full lowercase Git SHA" >&2
